@@ -1,6 +1,8 @@
 {
   "name": "adr",
   "description": "Agent 기반 ADR 관리 — 결정 박제 스킬(/adr:decision) + 준수 가드 훅. docs/decisions/<name>.md 단일 네임스페이스 규약.",
-  "version": "0.1.0",
-  "author": { "name": "Gunban" }
+  "version": "0.2.0",
+  "author": {
+    "name": "Gunban"
+  }
 }
