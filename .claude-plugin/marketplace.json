@@ -1,0 +1,11 @@
+{
+  "name": "gunban",
+  "owner": { "name": "Gunban" },
+  "plugins": [
+    {
+      "name": "adr",
+      "source": "./plugins/adr",
+      "description": "Agent 기반 ADR 관리 — 결정 박제 스킬(/adr:decision) + 준수 가드 훅"
+    }
+  ]
+}
